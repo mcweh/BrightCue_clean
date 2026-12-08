@@ -1,0 +1,40 @@
+# Local recordings, biometric data and processed output (never commit)
+/data/**
+!/data/raw/
+!/data/recovered/
+!/data/processed/
+!/data/raw/.gitkeep
+!/data/recovered/.gitkeep
+!/data/processed/.gitkeep
+*.wav
+*.WAV
+*.pcm
+*.PCM
+*.flac
+*.mp3
+*.csv
+*.CSV
+[Ss][0-9][0-9][0-9][0-9].[Tt][Xx][Tt]
+# Model weights and environments
+/models/**
+!/models/.gitkeep
+*.onnx
+*.pt
+*.pth
+*.safetensors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+# IDE, firmware builds and archives
+.vscode/
+.idea/
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+*.zip
+.DS_Store
