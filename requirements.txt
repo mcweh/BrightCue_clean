@@ -1,0 +1,5 @@
+flatbuffers==25.12.19
+numpy==2.5.5
+onnxruntime==1.32.0
+packaging==26.4
+protobuf==7.36.2
